@@ -81,6 +81,6 @@ Both models are trained, evaluated, and compared on multiple performance metrics
 - Deploy the model as a web application.
 
 ## 👨‍💻 Author
-- **Adarsh Raj**
+- **Gaurav Bhatnagar**
 
 ---
